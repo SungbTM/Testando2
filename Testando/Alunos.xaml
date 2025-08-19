@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Testando.Alunos"
+             Title="Alunos">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label 
+                Text="Quadrado para presente"
+                />
+            <Label 
+                Text="X para faltou"
+
+                />
+
+            <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Alexandre"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton3"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="ABruno"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton4"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Carlos"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton5"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Diego"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton6"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Eduardo"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton7"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Felipe"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton8"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Gustavo"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton9"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Henrique"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton10"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Igor"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton11"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="João Pedro"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton12"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Ana Clara"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton13"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Beatriz"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton14"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Camila"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton15"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Daniela"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton16"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Clara"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton17"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Fernanda"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton18"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Gabriela"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton19"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Helena"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton20"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame BorderColor="Gray" CornerRadius="5" Padding="10">
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                <Label Text="Isabela"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                    <CheckBox Grid.Column="2"
+      VerticalOptions="Center"
+      Margin="10,0,0,0" 
+         CheckedChanged="CheckBox_CheckedChanged_1" />
+
+                    <ImageButton x:Name="XButton2"
+     Grid.Column="1"
+     Source="img_simbolo_x.png"
+     BackgroundColor="Transparent"
+     WidthRequest="20"
+     HeightRequest="20"
+     Clicked="XButton_Clicked"
+     Margin="10,0,0,0" />
+                </Grid>
+        </Frame>
+        <Frame x:Name="AlunoFrame" BorderColor="Gray" CornerRadius="5" Padding="10">
+                <!-- "*, Auto, Auto" cria três colunas:
+                    * ocupa o espaço restante (para o texto)
+                    Auto ajusta o tamanho da primeira CheckBox
+                    Auto ajusta o tamanho da segunda CheckBox-->
+                <Grid ColumnDefinitions="*,Auto, Auto">
+                    
+                    <Label Text="Juliana"
+                       x:Name="AlunoLabel"
+                   VerticalOptions="Center"
+                   FontSize="16" />
+                <CheckBox Grid.Column="2"
+                      VerticalOptions="Center"
+                      Margin="10,0,0,0" 
+                         CheckedChanged="CheckBox_CheckedChanged_1" />
+                    
+                    <ImageButton x:Name="XButton"
+                     Grid.Column="1"
+                     Source="img_simbolo_x.png"
+                     BackgroundColor="Transparent"
+                     WidthRequest="20"
+                     HeightRequest="20"
+                     Clicked="XButton_Clicked"
+                     Margin="10,0,0,0" />
+                    
+                </Grid>
+        </Frame>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

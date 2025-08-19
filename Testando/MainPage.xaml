@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:local="clr-namespace:Testando"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="Testando.MainPage"
+            Title="Meu App">
+
+    
+    
+    <local:HomePage Title="Home" IconImageSource="home.png" />
+    <local:Alunos Title="Alunos" IconImageSource="person.png" />
+    <local:PerfilPage Title="Perfil" IconImageSource="person.png" />
+    
+
+</TabbedPage>

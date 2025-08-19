@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Testando.LoginPage"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+        
+        <Image Source="logo.png"
+               HeightRequest="250"
+               HorizontalOptions="Center" />
+
+        
+        <Entry x:Name="entryUsuario"
+               Placeholder="Usuário"
+               Keyboard="Default" />
+
+        <Entry x:Name="entrySenha"
+               Placeholder="Senha"
+               IsPassword="True" />
+
+        <Button Text="Entrar"
+                Clicked="OnLoginClicked"
+                BackgroundColor="#2196F3"
+                TextColor="White" />
+    </VerticalStackLayout>
+</ContentPage>
